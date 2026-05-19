@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicama Premium - Agencia de Viajes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-container">
+
+            <div class="logo">
+                 <img src="Logo_Chicama.jpg" alt="Chicama Premium" class="logo-img">
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#destinos" class="nav-link">Destinos</a></li>
+                <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+            </ul>
+            
+            <button class="btn btn-nav" id="navReserveBtn">Reservar</button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION CON CARRUSEL -->
+    <section id="home" class="hero">
+        <div class="carousel-container">
+            <div class="carousel-slide active" style="background-image: url('foto.jpg'); background-size: cover; background-position: center;">
+                    <h1 class="hero-title">Puerto Malabrigo</h1>
+                    <p class="hero-subtitle">Playas paradisiacas y aventuras inolvidables</p>
+                </div>
+            </div>
+            <div class="carousel-slide active" style="background-image: url('sdl23djr1g291.jpg'); background-size: cover; background-position: center;">
+                
+                <!-- Overlay azul -->
+                <div style="
+                    position: absolute;
+                    inset: 0;
+                    background: linear-gradient(135deg,  rgba(28, 48, 65, 0.699) 100%);
+                "></div>
+
+                <div class="carousel-content">
+                    <h1 class="hero-title">Trujillo</h1>
+                    <p class="hero-subtitle">Historia, cultura y modernidad en un destino único</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-controls">
+            <button class="carousel-dot active" data-index="0"></button>
+            <button class="carousel-dot" data-index="1"></button>
+        </div>
+
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-cta">
+            <button class="btn btn-large" id="heroReserveBtn">Reservar Ahora</button>
+        </div>
+    </section>
+
+    <!-- DESTINOS SECTION -->
+    <section id="destinos" class="destinos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Destinos</h2>
+                <p>Experiencias únicas en dos increíbles locaciones</p>
+            </div>
+
+            <div class="destinos-grid">
+                <!-- Destino 1 -->
+                <div class="destino-card">
+                    <div class="destino-image-wrapper">
+                        <div class="destino-image" style=" background-image: url('foto2.jpg'); background-size: cover; background-position: center;"></div>
+                        <div class="destino-tag">Playas</div>
+                    </div>
+                    <div class="destino-content">
+                        <h3>Trujillo - Puerto Malabrigo</h3>
+                        <p>Experimenta las mejores olas del Perú en un entorno de ensueño. Playas de arena blanca, gastronomía local y aventuras acuáticas.</p>
+                        <div class="features-list">
+                            <span class="feature-item">🏄 Surf de clase mundial</span>
+                            <span class="feature-item">🍽️ Gastronomía local</span>
+                            <span class="feature-item">🌅 Sunsets increíbles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destino 2 -->
+                <div class="destino-card">
+                    <div class="destino-image-wrapper">
+                        <div class="destino-image" style="background-image: url('Trujillo-centro.jpg'); background-size: cover; background-position: center;"></div>
+                        <div class="destino-tag">Cultura</div>
+                    </div>
+                    <div class="destino-content">
+                        <h3>Puerto Malabrigo - Trujillo</h3>
+                        <p>Descubre la riqueza histórica y cultural de Trujillo, la capital de la Costa Norte. Museos, playas y vida nocturna de primera categoría.</p>
+                        <div class="features-list">
+                            <span class="feature-item">🏛️ Patrimonio histórico</span>
+                            <span class="feature-item">🎭 Cultura viva</span>
+                            <span class="feature-item">🌃 Vida nocturna</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIA SECTION -->
+    <section id="experiencia" class="experiencia">
+        <div class="container">
+            <div class="section-header white">
+                <h2>¿Por Qué Chicama Premium?</h2>
+                <p>Experiencias excepcionales que superan expectativas</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card modern">
+                    <div class="feature-icon">✈️</div>
+                    <h3>Transporte Premium</h3>
+                    <p>Vehículos de lujo y traslados personalizados incluidos en todos nuestros paquetes</p>
+                </div>
+                <div class="feature-card modern">
+                    <div class="feature-icon">🏨</div>
+                    <h3>Alojamiento 5 Estrellas</h3>
+                    <p>Hoteles exclusivos con vistas panorámicas y servicios de lujo</p>
+                </div>
+                <div class="feature-card modern">
+                    <div class="feature-icon">👨‍💼</div>
+                    <h3>Guías Expertos</h3>
+                    <p>Profesionales certificados con amplio conocimiento local</p>
+                </div>
+                <div class="feature-card modern">
+                    <div class="feature-icon">⏰</div>
+                    <h3>Disponibilidad 24/7</h3>
+                    <p>Soporte continuo durante tu experiencia de viaje</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAQUETES SECTION -->
+    <section class="paquetes-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Paquetes Exclusivos</h2>
+                <p>Elige la experiencia perfecta para ti</p>
+            </div>
+
+            <div class="paquetes-grid">
+                <!-- Paquete 1 -->
+                <div class="paquete-card">
+                    <div class="paquete-badge">Inicio</div>
+                    <h3>Experiencia Esencial</h3>
+                    <div class="paquete-price">$799</div>
+                    <p class="paquete-duration">Por persona - 3 días</p>
+                    <ul class="paquete-features">
+                        <li>✓ 2 noches en hotel 4 estrellas</li>
+                        <li>✓ Transporte terrestre</li>
+                        <li>✓ Tours guiados diarios</li>
+                        <li>✓ Desayuno incluido</li>
+                        <li>✓ Asistencia 24/7</li>
+                    </ul>
+                    <button class="btn btn-paquete" data-paquete="Experiencia Esencial">Reservar Ahora</button>
+                </div>
+
+                <!-- Paquete 2 -->
+                <div class="paquete-card featured">
+                    <div class="paquete-badge featured-badge">Recomendado</div>
+                    <h3>Aventura Completa</h3>
+                    <div class="paquete-price">$1,299</div>
+                    <p class="paquete-duration">Por persona - 5 días</p>
+                    <ul class="paquete-features">
+                        <li>✓ 4 noches en hotel 5 estrellas</li>
+                        <li>✓ Transporte premium</li>
+                        <li>✓ Tours exclusivos</li>
+                        <li>✓ Todas las comidas incluidas</li>
+                        <li>✓ Actividades de aventura</li>
+                        <li>✓ Guía personal</li>
+                    </ul>
+                    <button class="btn btn-paquete btn-primary" data-paquete="Aventura Completa">Reservar Ahora</button>
+                </div>
+
+                <!-- Paquete 3 -->
+                <div class="paquete-card">
+                    <div class="paquete-badge">Lujo</div>
+                    <h3>Experiencia VIP</h3>
+                    <div class="paquete-price">$1,899</div>
+                    <p class="paquete-duration">Por persona - 7 días</p>
+                    <ul class="paquete-features">
+                        <li>✓ 6 noches en resort de lujo</li>
+                        <li>✓ Transporte ejecutivo</li>
+                        <li>✓ Tours privados personalizados</li>
+                        <li>✓ Gastronomía gourmet</li>
+                        <li>✓ Spa y bienestar</li>
+                        <li>✓ Concierge dedicado</li>
+                    </ul>
+                    <button class="btn btn-paquete" data-paquete="Experiencia VIP">Reservar Ahora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>¿Listo Para Tu Próxima Aventura?</h2>
+            <p>Contáctanos hoy y comienza a planificar la experiencia de tu vida</p>
+            <button class="btn btn-large btn-white" id="finalReserveBtn">Reservar Viaje</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Chicama Premium</h4>
+                    <p>Tu aliado en experiencias de viaje de lujo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 +51 914 801 132</p>
+                    <p>📧 info@chicamapremium.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com/ChicamaPremium?locale=es_LA" class="social-icon" target="_blank" title="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/51914801132" class="social-icon" target="_blank" title="WhatsApp">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.571l5.88-1.54A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.896 0-3.67-.523-5.19-1.433l-.371-.221-3.853 1.011.979-3.785-.242-.389A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+                            </svg>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/chicamapremium?brid=YWdncwG9l4ZzNUw4aHqXDm74q0M4" class="social-icon" target="_blank" title="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="17.5" cy="6.5" r="1.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chicama Premium. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
